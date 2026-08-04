@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-hanken: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-courier: 'Courier Prime', monospace;
+  }
+
+  body {
+    font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #FCF9F7;
+    color: #1b1c1b;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .font-mono {
+    font-family: 'Courier Prime', SFMono-Regular, Consolas, monospace !important;
+  }
+
+  .font-logo {
+    font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-display {
+    font-family: 'Plus Jakarta Sans', 'Hanken Grotesk', sans-serif;
+  }
+}
+
+/* Custom scrollbar and smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom radial gradient for hero */
+.hero-radial-bg {
+  background: radial-gradient(circle at 50% 30%, #FFFFFF 0%, #FCF9F7 70%);
+}
+

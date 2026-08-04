@@ -1,0 +1,6 @@
+{
+  "name": "FairBill",
+  "description": "Hospital billing error audit and overcharge checker tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
